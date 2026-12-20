@@ -1,73 +1,74 @@
 {
   "title": "축구 영상",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "videos": [
-    {
-      "id": "YjKxt2OC8l4",
-      "title": "메시가 진짜 착할 수밖에 없는 이유 ㅋㅋㅋ",
-      "tag": "축구",
-      "note": "조회수 211.4만 · 6일 전 · 저게됨?",
-      "short": true
-    },
     {
       "id": "P2GYLs_N2YA",
       "title": "피파랭킹 1위 상대 당황케하던 그시절",
       "tag": "축구",
-      "note": "조회수 186.1만 · 3일 전 · 축농야배",
+      "note": "조회수 208.5만 · 4일 전 · 축농야배",
+      "short": true
+    },
+    {
+      "id": "wMN3InEqEnI",
+      "title": "Everyone Underestimated Mitchell's Football Skills! #shorts #football",
+      "tag": "축구",
+      "note": "조회수 168만 · 3일 전 · FutSphere",
       "short": true
     },
     {
       "id": "4XiHehWozLQ",
       "title": "완벽한 오프사이드 트랩을 성공시켰더니 ㄷㄷ",
       "tag": "축구",
-      "note": "조회수 156.4만 · 4일 전 · 말해뭐해",
+      "note": "조회수 166.4만 · 5일 전 · 말해뭐해",
       "short": true
     },
     {
       "id": "KDE63UlI0Og",
       "title": "[코파 델 레이] 아로사 vs AT. 마드리드 이강인 주요장면",
       "tag": "축구",
-      "note": "조회수 152.7만 · 2일 전 · 쿠팡플레이 스포츠"
+      "note": "조회수 160.8만 · 3일 전 · 쿠팡플레이 스포츠"
+    },
+    {
+      "id": "Q4cXnbUDadE",
+      "title": "안정환의 PK방식을 거부했던 페루선출 게바라",
+      "tag": "축구",
+      "note": "조회수 158.8만 · 6일 전 · 도파작파",
+      "short": true
     },
     {
       "id": "CkNnHAbXjI0",
       "title": "발베르데 VS 제라드 VS 즐라탄 슛파워 대결",
       "tag": "축구",
-      "note": "조회수 147.4만 · 5일 전 · 축구마당",
+      "note": "조회수 150.8만 · 6일 전 · 축구마당",
       "short": true
     },
     {
-      "id": "ZA2vH0hCC3E",
-      "title": "PERFORMANDO ⚽️ con GOMEZ, JAVI, DANI y RODRI #futbol #football #viral",
+      "id": "2BHqlTCDLQs",
+      "title": "손흥민의 심장을 뛰게 만든 잊지 못할 순간의 뒷이야기",
       "tag": "축구",
-      "note": "조회수 146.8만 · 4일 전 · Robledo Fútbol"
+      "note": "조회수 149만 · 1일 전 · 슛됐다",
+      "short": true
     },
     {
       "id": "xW0kareGl5c",
       "title": "세상에서 제일 친절한 축구팀 ㅋㅋㅋ",
       "tag": "축구",
-      "note": "조회수 124.8만 · 5일 전 · 저게됨?",
+      "note": "조회수 128.8만 · 6일 전 · 저게됨?",
+      "short": true
+    },
+    {
+      "id": "cFO16B46yus",
+      "title": "유상철 눈으로 본 월드컵 역사상 가장 빠른 골, 11초 ⚽",
+      "tag": "축구",
+      "note": "조회수 121.4만 · 3일 전 · 전지적1인칭시점",
       "short": true
     },
     {
       "id": "mrSm1yN4-wo",
       "title": "[프리미어리그] 15R 크리스탈 팰리스 vs 맨유 2분 하이라이트",
       "tag": "축구",
-      "note": "조회수 116만 · 5일 전 · 쿠팡플레이 스포츠"
-    },
-    {
-      "id": "cFO16B46yus",
-      "title": "유상철 눈으로 본 월드컵 역사상 가장 빠른 골, 11초 ⚽",
-      "tag": "축구",
-      "note": "조회수 114.5만 · 2일 전 · 전지적1인칭시점",
-      "short": true
-    },
-    {
-      "id": "340q8KgS1lA",
-      "title": "고대 카르텔보다 심하다는 유도 국대 축구 티오 #조준호 #이천수",
-      "tag": "축구",
-      "note": "조회수 113.9만 · 6일 전 · 캠터리",
-      "short": true
+      "note": "조회수 116.8만 · 6일 전 · 쿠팡플레이 스포츠"
     }
   ]
 }
